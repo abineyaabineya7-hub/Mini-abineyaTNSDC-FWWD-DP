@@ -12,7 +12,7 @@
 
 📫 Reach me:
 - Email: abineyaabineya7@gmail.com
-- LinkedIn: miniabineya|linkedin
+- LinkedIn: linkedin.com/in/miniabineya
 
 ## 🛠️ Skills
 
